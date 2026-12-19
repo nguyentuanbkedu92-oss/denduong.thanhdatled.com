@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /backup-1912/
+Disallow: /backup/
+Disallow: /admin/
 
 Sitemap: https://denduong.thanhdatled.com/sitemap.xml
