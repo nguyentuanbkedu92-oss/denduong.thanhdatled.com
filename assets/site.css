@@ -201,3 +201,8 @@ figure figcaption{font-size:13px;line-height:1.45;color:#64748b;text-align:cente
   .tdl-cta a{min-width:0;font-size:14px;padding:12px 4px}
 }
 /* tdl-v3-patch:end */
+/* tdl-v3-20261227b: main full width, breadcrumb wrap (fix header flex squeeze) */
+main{display:block;width:100%;box-sizing:border-box}
+.detail-wrap{width:100%}
+.breadcrumb{overflow-wrap:break-word}
+@media(max-width:768px){.detail-wrap>.container{padding:0!important}.short-desc{font-size:15px;line-height:1.6}}
