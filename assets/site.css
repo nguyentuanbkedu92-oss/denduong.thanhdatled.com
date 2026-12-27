@@ -206,3 +206,19 @@ main{display:block;width:100%;box-sizing:border-box}
 .detail-wrap{width:100%}
 .breadcrumb{overflow-wrap:break-word}
 @media(max-width:768px){.detail-wrap>.container{padding:0!important}.short-desc{font-size:15px;line-height:1.6}}
+/* tdl-v3-20261227c: audit mobile toan site */
+@media(max-width:768px){
+  .site-header{padding:10px 14px}
+  .detail-wrap>.container{padding:0!important}
+  .breadcrumb{padding:0!important;margin:4px 0 8px}
+  .related-grid,.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .content-section{padding:16px 12px!important}
+  .spec-table,.article-body table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .product-card h3,.article-card h3{overflow-wrap:break-word}
+  .listing-search input{max-width:100%}
+  .category-tools input{min-width:0;width:100%}
+  .site-footer{padding:28px 16px 84px!important}
+  .hero,.section-block{padding-left:0;padding-right:0}
+  img{height:auto}
+  .product-card img,.article-card img{height:128px!important}
+}
